@@ -1,0 +1,34 @@
+{
+  "name": "Agnes AI 全能插件",
+  "id": "tongflow-api-agnes-all",
+  "version": "1.0.0",
+  "author": "Agnes AI",
+  "description": "整合Agnes大模型、文生图、图生视频三合一API插件，免费高速调用",
+  "tags": ["大模型", "文生图", "图生视频", "免费AI"],
+  "slot_support": ["gen-text", "image-gen", "gen-video"],
+  "env": [
+    {
+      "key": "AGNES_API_KEY",
+      "desc": "Agnes平台API密钥，sk开头",
+      "required": true
+    },
+    {
+      "key": "AGNES_TEXT_MODEL",
+      "desc": "文本模型名称",
+      "required": false,
+      "default": "agnes-2.0-flash"
+    },
+    {
+      "key": "AGNES_IMAGE_MODEL",
+      "desc": "绘图模型",
+      "required": false,
+      "default": "agnes-image-2.1-flash"
+    },
+    {
+      "key": "AGNES_VIDEO_MODEL",
+      "desc": "视频模型",
+      "required": false,
+      "default": "agnes-video-v2.0"
+    }
+  ]
+}
